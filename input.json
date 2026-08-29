@@ -1,0 +1,18 @@
+{
+    "hemoglobin": {
+        "value": 13.5,
+        "unit": "g/dL"
+    },
+    "glucose": {
+        "value": 110,
+        "unit": "mg/dL"
+    },
+    "platelets": {
+        "value": 250000,
+        "unit": "/µL"
+    },
+    "wbc": {
+        "value": 7000,
+        "unit": "/µL"
+    }
+}
